@@ -1,0 +1,24 @@
+
+====================================
+      DATA CLEANING REPORT
+====================================
+
+Original Rows              : 4653
+Duplicate Rows Removed     : 1880
+Rows After Cleaning        : 2773
+
+Missing Values Handled
+
+PaymentTier                : Filled with Median
+ExperienceInCurrentDomain  : Filled with Median
+LeaveOrNot                 : Filled with Mode
+EverBenched                : Filled with Mode
+
+Text Standardization
+-------------------------
+Education
+City
+Gender
+EverBenched
+
+Cleaning Status : SUCCESS
